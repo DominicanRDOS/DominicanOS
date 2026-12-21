@@ -1,24 +1,19 @@
-This is free and unencumbered software released into the public domain.
+SPDX-License-Identifier: GPL-3.0-or-later
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+Dominican OS — project license notice
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+Unless a file or directory states otherwise, original source code authored specifically
+for the Dominican OS project is intended to be licensed under the GNU General Public
+License, version 3 or (at your option) any later version.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+The complete license text is available from the Free Software Foundation:
+https://www.gnu.org/licenses/gpl-3.0.txt
 
-For more information, please refer to <https://unlicense.org>
+A copy of the license should accompany distributions of this software. If you received
+this file without the full license text, obtain the official text from the URL above.
+
+Third-party components are NOT relicensed by this notice. They remain subject to their
+respective upstream licenses, copyright notices, and attribution requirements. In
+particular, the upstream Linux kernel is licensed under GPL-2.0-only.
+
+SPDX identifier for original Dominican OS code: GPL-3.0-or-later
